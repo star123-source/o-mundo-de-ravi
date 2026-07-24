@@ -29,14 +29,19 @@ def menu():
             print(" Quando abre os olhos, não está mais em seu quarto...")
             print("--------------------------------------------------------------------------------------------------------------\n")
 
-        elif opcao == '2':
-            print("Você entrou na mente de Ravi.\n")
-            print("Suas escolhas mudam a história.\n")
             time.sleep(2)
             print(" — Bem-vindo à mente de Ravi.\n")
             time.sleep(1)
             jogo()
             break
+
+        elif opcao == '2':
+            print("COMO JOGAR\n")
+            print("Você entrou na mente de Ravi.\n")
+            print("Suas escolhas mudam a história.\n")
+            print("Digite o número correspondente à sua decisão quando solicitado.\n")
+            time.sleep(2)
+            
         elif opcao == '3':
                     print("/nAté logo, Vitor!") 
                     return False
