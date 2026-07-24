@@ -42,10 +42,11 @@ def menu():
                     return False
         else:
               print("Opção inválida.\n")
-if menu() != False
-print("Você está em uma sala escura na mente de Ravi...")
-print("[1] - Explorar corredor das memórias")
-print("[2] - Procurar uma saída")
-print("[3] - Seguir voz desconhecida")
+
+if menu() != False:
+        print("Você está em uma sala escura na mente de Ravi...")
+        print("[1] - Explorar corredor das memórias")
+        print("[2] - Procurar uma saída")
+        print("[3] - Seguir voz desconhecida")
 
 
