@@ -1,14 +1,20 @@
-def main():
-    while True
-        print('O mundo de Ravi')
+def menu():
+    while True:
+        print('=== MENTE DE RAVI===')
         print('Menu Interativo')
         print()
         print('Bem-vindo à mente de Ravi')
         print()
-        print('[1] - Jogar')
-        print('[2] - Créditos')
-        print('[3] - Sair')
+        print("[1] - Novo Jogo")
+        print("[2] - Como Jogar")
+        print("[3] - Sair")
 
-        resp =int(input('Sua Opção:'))
-        if resp == 1:
-            pass
+        opção = (input("escolha uma opção:"))
+        
+        if opção == "1":
+            jogo()
+        elif opção == "2":
+            print("\nVocê entrou na mente de Ravi.")
+            print("Suas escolhas mudam a história.\n")
+        elif opção == "3":
+            print("Até logo!")
