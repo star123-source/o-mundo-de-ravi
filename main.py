@@ -40,7 +40,8 @@ def jogo():
 
                 elif acao == "2":
                     print("\nYou vê vários brinquedos espalhados pelo chão.")
-                    print("Ravi está com dificuldades para organizar tudo sozinho.")
+                    print("Ravi começa a guardar os brinquedos.")
+                    print("Mas para no meio do caminho ao ouvir um pássaro pela janela.")
                     print("Deseja ajudar Ravi a arrumar os brinquedos?\n")
                     print("[1] Sim, ajudar a organizar.")
                     print("[2] Não, deixar ele fazer sozinho\n")
@@ -50,9 +51,9 @@ def jogo():
                     if escolha_ajuda == "1":
                         ajudou_brinquedos = True
                         print("\nVocê pega um dinossauro laranja e coloca na estante junto com os outros.")
-                        print("Uau! Você gosta mesmo de arrumar eles assim. Com mais esse já encheu a quinta fileira.")
-                        print("- Desse jeito as coisas ficam melhor...")
-                        print("É como se eles estivessem protegidos.\n")
+                        print("Uau! Você gosta mesmo de arrumar eles assim. Com mais esse já encheu a quinta fileira.\n")
+                        print("Diz Ravi - Desse jeito as coisas ficam melhor...")
+                        print("Eu sempre guardo os brinquedos nessa ordem\n")
                     else:
                         ajudou_brinquedos = False
                         print("\nVocê decide não mexer em nada.\n")
@@ -82,7 +83,7 @@ def jogo():
                         print("Como você ajudou com os brinquedos, a mente dele parece mais calorosa com você ( ◜◡◝ )\n")
                     else:
                         print("\nAs paredes parecem frias e distantes.")
-                        print("As imagens estão borradas e difíceis de enxergar...")
+                        print("As imagens estão borradas e com textos difíceis de enxergar...")
                         print("Talvez você devesse dar mais atenção ao Ravi em outras salas. (｡•́︿•̀｡)\n")
                                         
                 elif acao == "2":
@@ -91,26 +92,48 @@ def jogo():
                 else:
                     print("\nOpção inválida! Escolha 1 ou 2.\n")
 
-        # ------------------- SALA 3 -------------------
+        # sala 3
         elif sala == '3':
             print("\nVocê ouve uma voz sussurrando ao longe...")
             if ajudou_brinquedos:
-                print("A voz diz: 'Vitor... obrigado por não me deixar só...' ( ◜◡◝ )")
+                print("\nA voz diz: 'Vitor... obrigado por não me deixar só...' ( ◜◡◝ )\n")
             else:
-                print("Um silêncio assustador toma conta da sala... Ravi parece solitário. (｡•́︿•̀｡)")
+                print("\nUm silêncio assustador toma conta da sala... Ravi parece solitário. (｡•́︿•̀｡)\n")
             time.sleep(2)
 
-        # ------------------- SAIR DO JOGO -------------------
+        # ---Sair do jogo---
         elif sala == '4':
             print("Saindo da mente de Ravi...\n")
-            break
-        else:
-            print("Opção inválida no corredor.\n")
+            while True:
+
+                print("Deseja saber mais sobre os transtornos abordados?: \n")            
+                print("[1] Sim!!")
+                print("[2] Não, obrigado!\n")
+
+                saber_mais = input("Escolha: ")
+                        
+                if saber_mais == "1":
+                    print("O jogo foi desenvolvido com o objetivo de promover a conscientização sobre TDAH, autismo [TEA] e dislexia")
+                    print("As situações apresentadas foram inspiradas em características que algumas pessoas podem vivenciar.")
+                    print("Mas não representam todas as caracteristícas de quem tem TDAH, autismo ou dislexia.\n")
+                    print("Como eles se manifestam no personagem Ravi?\n")
+                    print("TDAH: Dificuldade em organizar seus brinquedos e se distraí facilmente (Sala Galhos do Pensamento)\n")
+                    print("Autismo: Sensibilidade aos sons e preferência por padrões\n")
+                    print("Dislexia: Dificuldade em memorizar as cartas do jogo ou cansaço mental (Sala das Memórias)\n")
+                    menu()
+                    break                 
+                        
+                elif saber_mais == "2":
+                    print("Ok. Obrigado por jogar!\n")
+                    menu()
+                    break
+            else:
+                print("Opção inválida no corredor.\n")
 
 # Menu Inicial
 def menu():
     while True:
-        print("=== MENTE DE RAVI ===\n")
+        print("=== A MENTE DE RAVI ===\n")
         print("Olá, Bem-vindo à mente de Ravi\n")
         print("Menu Interativo\n")
         print("[1] - Novo Jogo (Iniciar como Vitor)")
