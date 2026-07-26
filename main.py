@@ -44,7 +44,7 @@ def jogo():
                     print("Mas para no meio do caminho ao ouvir um pássaro pela janela.")
                     print("Deseja ajudar Ravi a arrumar os brinquedos?\n")
                     print("[1] Sim, ajudar a organizar.")
-                    print("[2] Não, deixar ele fazer sozinho\n")
+                    print("[2] Não, deixar ele fazer sozinho.\n")
 
                     escolha_ajuda = input("Sua decisão: ")
 
@@ -53,7 +53,7 @@ def jogo():
                         print("\nVocê pega um dinossauro laranja e coloca na estante junto com os outros.")
                         print("Uau! Você gosta mesmo de arrumar eles assim. Com mais esse já encheu a quinta fileira.\n")
                         print("Diz Ravi - Desse jeito as coisas ficam melhor...")
-                        print("Eu sempre guardo os brinquedos nessa ordem\n")
+                        print("Eu sempre guardo os brinquedos nessa ordem.\n")
                     else:
                         ajudou_brinquedos = False
                         print("\nVocê decide não mexer em nada.\n")
@@ -117,9 +117,9 @@ def jogo():
                     print("As situações apresentadas foram inspiradas em características que algumas pessoas podem vivenciar.")
                     print("Mas não representam todas as caracteristícas de quem tem TDAH, autismo ou dislexia.\n")
                     print("Como eles se manifestam no personagem Ravi?\n")
-                    print("TDAH: Dificuldade em organizar seus brinquedos e se distraí facilmente (Sala Galhos do Pensamento)\n")
-                    print("Autismo: Sensibilidade aos sons e preferência por padrões\n")
-                    print("Dislexia: Dificuldade em memorizar as cartas do jogo ou cansaço mental (Sala das Memórias)\n")
+                    print("TDAH: Dificuldade em organizar seus brinquedos e se distraí facilmente.\n")
+                    print("Autismo: Sensibilidade aos sons e preferência por padrões.\n")
+                    print("Dislexia: Dificuldade em memorizar as cartas do jogo ou cansaço mental.\n")
                     menu()
                     break                 
                         
@@ -147,10 +147,10 @@ def menu():
             print(" Você (Vitor) e Ravi estavam reunidos com mais dois amigos numa tarde tranquila de férias.")
             print(" Sobre a mesa estavam espalhadas cartas do Jogo da Memória.")
             print("\n — Ravi é a sua vez! — disse um dos amigos.")
-            print(" Ravi olhou para as cartas por alguns segundos...")
-            print("Na carta aparece:PLANETA\n")
+            print(" Ravi olhou para as cartas por alguns segundos...\n")
+            print("Na carta aparece: PLANETA\n")
             print("Ravi lê baixinho:\n")
-            print("— Planta... não... planeta.")
+            print("Planta... não... planeta.")
             print("\n — O que eu preciso fazer mesmo?... Deixa para lá, não quero mais jogar...")
             print("\n Os amigos trocaram olhares. Você ficou pensando se Ravi estava apenas bravo ou cansado.")
             print("\n Naquela noite, você foi dormir com aquela cena na cabeça...")
