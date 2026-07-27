@@ -35,8 +35,8 @@ def jogo():
                 if acao == "1":
                     print("\nRavi se assusta com a sua presença")
                     print("- QUE SUSTO! Ah é você Vitor essa música não para (╥﹏╥) \n")
-                    print("Após desligar a música o garoto parece se acalmar")
                     print("- Bem melhor agora! ( ◜◡◝ )\n")
+                    print("Quando o som fica alto parece que tudo acontece ao mesmo tempo...")
 
                 elif acao == "2":
                     print("\nYou vê vários brinquedos espalhados pelo chão.")
@@ -52,8 +52,8 @@ def jogo():
                         ajudou_brinquedos = True
                         print("\nVocê pega um dinossauro laranja e coloca na estante junto com os outros.")
                         print("Uau! Você gosta mesmo de arrumar eles assim. Com mais esse já encheu a quinta fileira.\n")
-                        print("Diz Ravi - Desse jeito as coisas ficam melhor...")
-                        print("Eu sempre guardo os brinquedos nessa ordem.\n")
+                        print("Diz Ravi: - Desse jeito as coisas ficam melhor...")
+                        print("Se eles ficam fora de ordem parece que alguma coisa está errada.\n")
                     else:
                         ajudou_brinquedos = False
                         print("\nVocê decide não mexer em nada.\n")
