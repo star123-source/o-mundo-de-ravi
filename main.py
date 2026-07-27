@@ -122,7 +122,7 @@ def jogo():
                     print("Dislexia: Dificuldade em memorizar as cartas do jogo ou cansaço mental.\n")
                     print("Agora você saiu da mente de Ravi\n")
                     print("Talvez amanhã ele possa voltar a enfrentar desafios...\n")
-                    print("Por isso é importante compreender e ajudar aqueles que enfrentam esses desafios.\n")
+                    
                     
                     menu()
                     break                 
