@@ -36,7 +36,7 @@ def jogo():
                     print("\nRavi se assusta com a sua presença")
                     print("- QUE SUSTO! Ah é você Vitor essa música não para (╥﹏╥) \n")
                     print("- Bem melhor agora! ( ◜◡◝ )\n")
-                    print("Quando o som fica alto parece que tudo acontece ao mesmo tempo...")
+                    print("Quando o som fica alto parece que tudo acontece ao mesmo tempo...\n")
 
                 elif acao == "2":
                     print("\nYou vê vários brinquedos espalhados pelo chão.")
@@ -120,6 +120,10 @@ def jogo():
                     print("TDAH: Dificuldade em organizar seus brinquedos e se distraí facilmente.\n")
                     print("Autismo: Sensibilidade aos sons e preferência por padrões.\n")
                     print("Dislexia: Dificuldade em memorizar as cartas do jogo ou cansaço mental.\n")
+                    print("Agora você saiu da mente de Ravi\n")
+                    print("Talvez amanhã ele possa voltar a enfrentar desafios...\n")
+                    print("Por isso é importante compreender e ajudar aqueles que enfrentam esses desafios.\n")
+                    
                     menu()
                     break                 
                         
